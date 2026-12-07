@@ -4,6 +4,8 @@ layout: essay
 order: 1500
 ---
 
+December 2026
+
 Adler, P. et al. (eds.) (2013) Art and the Internet. London: Black Dog Publishing.
 
 Benthall, J. (1972) *Science and Technology in Art Today*. London: Thames & Hudson.
